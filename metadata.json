@@ -1,0 +1,6 @@
+{
+  "name": "Scanner Core — Stage 1 Vision Pipeline",
+  "description": "Offline-first C++17 & OpenCV 4.x document scanner core pipeline with interactive browser vision workbench, synthetic regression suite, and CMake/GoogleTest codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
